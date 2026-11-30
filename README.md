@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,472 · **Forks**: 357 · **Open issues**: 238 · **Contributors**: 59
+- **Stars**: 6,472 · **Forks**: 358 · **Open issues**: 238 · **Contributors**: 59
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 2 | 1 | 2 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 3 | 1 | 3 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 10 | 2 | 11 | 0 |
-| last720d | 2024-12-09 | 4 | 29 | 23 | 10 | 23 | 83 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 2 | 1 | 2 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 3 | 1 | 3 | 0 |
+| 360d | 2025-12-05 | 0 | 0 | 10 | 2 | 11 | 0 |
+| last720d | 2024-12-10 | 4 | 29 | 23 | 10 | 23 | 81 |
 
 ## Release assets
 
@@ -103,18 +103,6 @@ Lowest-scoring checks:
 | [popeye_windows_arm64.tar.gz](https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_windows_arm64.tar.gz) | 17.7 MiB | `native/win/arm64` |
 | [popeye_windows_arm64.tar.gz.sbom.json](https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_windows_arm64.tar.gz.sbom.json) | 225.3 KiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **18** distros on [repology.org](https://repology.org/project/popeye). **16** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.22.1` | ✅ latest |
-| Homebrew | `0.22.1` | ✅ latest |
-| Nix unstable | `0.22.1` | ✅ latest |
-| Alpine edge | `0.22.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.22.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for popeye lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `popeye` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -124,4 +112,4 @@ Install metadata for popeye lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:40:25Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:07:50Z._
