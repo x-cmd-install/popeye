@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,472 · **Forks**: 358 · **Open issues**: 238 · **Contributors**: 59
+- **Stars**: 6,470 · **Forks**: 358 · **Open issues**: 238 · **Contributors**: 59
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 2 | 1 | 2 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 3 | 1 | 3 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 10 | 2 | 11 | 0 |
-| last720d | 2024-12-10 | 4 | 29 | 23 | 10 | 23 | 81 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 2 | 1 | 2 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 3 | 1 | 3 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 10 | 2 | 11 | 0 |
+| last720d | 2024-12-11 | 4 | 29 | 23 | 10 | 23 | 81 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for popeye lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:07:50Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:43:24Z._
