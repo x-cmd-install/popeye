@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3038,
       "digest": null,
-      "download_count": 6448,
+      "download_count": 6491,
       "created_at": "2025-01-28T15:34:41Z",
       "updated_at": "2025-01-28T15:34:42Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/checksums.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 21614363,
       "digest": null,
-      "download_count": 1423,
+      "download_count": 1424,
       "created_at": "2025-01-28T15:32:07Z",
       "updated_at": "2025-01-28T15:33:47Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 234933,
       "digest": null,
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2025-01-28T15:34:40Z",
       "updated_at": "2025-01-28T15:34:41Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_darwin_amd64.tar.gz.sbom.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 20278984,
       "digest": null,
-      "download_count": 13452,
+      "download_count": 13496,
       "created_at": "2025-01-28T15:32:07Z",
       "updated_at": "2025-01-28T15:33:29Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 233462,
       "digest": null,
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2025-01-28T15:34:37Z",
       "updated_at": "2025-01-28T15:34:38Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_darwin_arm64.tar.gz.sbom.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 21122889,
       "digest": null,
-      "download_count": 112,
+      "download_count": 113,
       "created_at": "2025-01-28T15:32:07Z",
       "updated_at": "2025-01-28T15:33:34Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_freebsd_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 235088,
       "digest": null,
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2025-01-28T15:34:41Z",
       "updated_at": "2025-01-28T15:34:42Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_freebsd_amd64.tar.gz.sbom.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 233616,
       "digest": null,
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2025-01-28T15:34:35Z",
       "updated_at": "2025-01-28T15:34:36Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_freebsd_arm64.tar.gz.sbom.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 22151332,
       "digest": null,
-      "download_count": 343,
+      "download_count": 346,
       "created_at": "2025-01-28T15:33:39Z",
       "updated_at": "2025-01-28T15:34:50Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_amd64.apk"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 21224650,
       "digest": null,
-      "download_count": 4784,
+      "download_count": 4794,
       "created_at": "2025-01-28T15:34:24Z",
       "updated_at": "2025-01-28T15:34:59Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_amd64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 21148625,
       "digest": null,
-      "download_count": 86824,
+      "download_count": 87109,
       "created_at": "2025-01-28T15:32:07Z",
       "updated_at": "2025-01-28T15:33:38Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_amd64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 234776,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2025-01-28T15:34:39Z",
       "updated_at": "2025-01-28T15:34:40Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_amd64.tar.gz.sbom.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 20102197,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2025-01-28T15:33:30Z",
       "updated_at": "2025-01-28T15:34:40Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_arm64.rpm"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 19275906,
       "digest": null,
-      "download_count": 9933,
+      "download_count": 9993,
       "created_at": "2025-01-28T15:32:06Z",
       "updated_at": "2025-01-28T15:33:20Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_arm64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 233308,
       "digest": null,
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2025-01-28T15:34:37Z",
       "updated_at": "2025-01-28T15:34:38Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_arm64.tar.gz.sbom.json"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 233614,
       "digest": null,
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2025-01-28T15:34:34Z",
       "updated_at": "2025-01-28T15:34:35Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_ppc64le.tar.gz.sbom.json"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 233308,
       "digest": null,
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2025-01-28T15:34:41Z",
       "updated_at": "2025-01-28T15:34:42Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_linux_s390x.tar.gz.sbom.json"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 20863743,
       "digest": null,
-      "download_count": 1225,
+      "download_count": 1263,
       "created_at": "2025-01-28T15:32:07Z",
       "updated_at": "2025-01-28T15:33:42Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_windows_amd64.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 232137,
       "digest": null,
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2025-01-28T15:34:39Z",
       "updated_at": "2025-01-28T15:34:40Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_windows_amd64.tar.gz.sbom.json"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 18581565,
       "digest": null,
-      "download_count": 199,
+      "download_count": 202,
       "created_at": "2025-01-28T15:32:07Z",
       "updated_at": "2025-01-28T15:33:20Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_windows_arm64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 230657,
       "digest": null,
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2025-01-28T15:34:32Z",
       "updated_at": "2025-01-28T15:34:33Z",
       "browser_download_url": "https://github.com/derailed/popeye/releases/download/v0.22.1/popeye_windows_arm64.tar.gz.sbom.json"
