@@ -1,10 +1,33 @@
-- repo: nix_stable_25_11
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: popeye
+  binname: popeye
   visiblename: popeye
   version: 0.22.1
-  origversion: null
+  origversion: 0.22.1-1
   status: newest
   summary: Kubernetes cluster resource sanitizer
+  licenses:
+    - Apache
+- repo: aur
+  srcname: popeye-bin
+  binname: popeye-bin
+  visiblename: popeye-bin
+  version: 0.22.1
+  origversion: 0.22.1-1
+  status: newest
+  summary: A Kubernetes cluster resource sanitizer
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - Apache 2
+- repo: nix_stable_24_05
+  srcname: popeye
+  visiblename: popeye
+  version: 0.21.3
+  origversion: null
+  status: outdated
+  summary: A Kubernetes cluster resource sanitizer
   maintainers:
     - bryanasdev000@gmail.com
   licenses:
@@ -33,24 +56,12 @@
   summary: Kubernetes cluster resource sanitizer
   licenses:
     - Apache
-- repo: aur
-  srcname: popeye-bin
-  binname: popeye-bin
-  visiblename: popeye-bin
-  version: 0.22.1
-  origversion: 0.22.1-1
-  status: newest
-  summary: A Kubernetes cluster resource sanitizer
-  maintainers:
-    - seniordevops@aur
-  licenses:
-    - Apache 2
 - repo: freebsd
   srcname: sysutils/popeye
   binname: popeye
   visiblename: sysutils/popeye
   version: 0.22.1
-  origversion: 0.22.1_18
+  origversion: 0.22.1_19
   status: newest
   summary: Kubernetes cluster resource sanitizer
   maintainers:
@@ -100,28 +111,6 @@
   summary: Kubernetes cluster resource sanitizer
   licenses:
     - Apache
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: popeye
-  binname: popeye
-  visiblename: popeye
-  version: 0.22.1
-  origversion: 0.22.1-1
-  status: newest
-  summary: Kubernetes cluster resource sanitizer
-  licenses:
-    - Apache
-- repo: nix_stable_24_05
-  srcname: popeye
-  visiblename: popeye
-  version: 0.21.3
-  origversion: null
-  status: outdated
-  summary: A Kubernetes cluster resource sanitizer
-  maintainers:
-    - bryanasdev000@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: popeye
   visiblename: popeye
@@ -144,7 +133,29 @@
     - bryanasdev000@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: popeye
+  visiblename: popeye
+  version: 0.22.1
+  origversion: null
+  status: newest
+  summary: Kubernetes cluster resource sanitizer
+  maintainers:
+    - bryanasdev000@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: popeye
+  visiblename: popeye
+  version: 0.22.1
+  origversion: null
+  status: newest
+  summary: Kubernetes cluster resource sanitizer
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: popeye
   visiblename: popeye
   version: 0.22.1
@@ -175,24 +186,13 @@
     - popeye-debugsource
   visiblename: popeye
   version: 0.22.1
-  origversion: 0.22.1-1.8
+  origversion: 0.22.1-1.9
   status: newest
   summary: A Kubernetes cluster resource sanitizer
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: popeye
-  binname: popeye
-  visiblename: popeye
-  version: 0.22.1
-  origversion: 0.22.1-1
-  status: newest
-  summary: Kubernetes cluster resource sanitizer
-  licenses:
-    - Apache
 - repo: scoop
   subrepo: main
   binname: popeye
